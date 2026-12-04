@@ -24,11 +24,11 @@ Titles are given in their original Portuguese, with an English translation where
 | `05-pintura-5.jpg` | Rescue of the passengers of the barque *Ocean Monarch* by a Brazilian frigate (scene from 1848) | Samuel Walters | Itaú Cultural / Brasiliana Iconográfica |
 | `06-pintura-6.jpg` | *Paisagem urbana* (Urban Landscape; attributed, c. 1870) | Adolphe Potémont | Pinacoteca do Estado de São Paulo |
 | `07-pintura-7.jpg` | *Palácio Imperial de Petrópolis* (Imperial Palace of Petrópolis, c. 1855), oil on canvas | Agostinho José da Mota | Pinacoteca do Estado de São Paulo |
-| `08-pintura-8.jpg` | *Vista da cidade de Salvador* (View of the City of Salvador, c. 1860) | Unidentified author | Pinacoteca do Estado de São Paulo |
+| `08-pintura-8.webp` | *Vista da cidade de Salvador* (View of the City of Salvador, c. 1860) | Unidentified author | Pinacoteca do Estado de São Paulo |
 | `09-pintura-9.jpg` | *Cachoeira de Paulo Afonso* (Paulo Afonso Falls, c. 1863), oil on canvas | Germano Wahnschaffe | Coleção Brasiliana Itaú |
-| `10-pintura-10.jpg` | *Avenue of Palms. Botanical Gardens. Rio de Janeiro*, watercolor | Anonymous | Coleção Brasiliana Iconográfica |
+| `10-pintura-10.webp` | *Avenue of Palms. Botanical Gardens. Rio de Janeiro*, watercolor | Anonymous | Coleção Brasiliana Iconográfica |
 | `11-pintura-11.jpg` | *Revista das tropas destinadas a Montevidéu, na Praia Grande* (Review of the Troops Bound for Montevideo, at Praia Grande) | Jean-Baptiste Debret | Pinacoteca do Estado de São Paulo |
-| `12-sagracao-de-dom-pedro-ii.jpg` | *Estudo para a Sagração de Dom Pedro II* (Study for the Consecration of Dom Pedro II, c. 1840) | Manuel de Araújo Porto-Alegre | Preparatory study |
+| `12-sagracao-de-dom-pedro-ii.webp` | *Estudo para a Sagração de Dom Pedro II* (Study for the Consecration of Dom Pedro II, c. 1840) | Manuel de Araújo Porto-Alegre | Preparatory study |
 | `13-batalha-do-riachuelo.jpg` | *Batalha do Riachuelo* (Battle of Riachuelo), copy at the Palácio Pedro Ernesto (Rio de Janeiro) | **To be confirmed** (author of the copy) | The subject is Victor Meirelles's *Combate Naval do Riachuelo*; the author of this copy has not been identified |
 | `16-primeira-missa-no-brasil.jpg` | *A Primeira Missa no Brasil* (The First Mass in Brazil, 1861) | Victor Meirelles | Museu Nacional de Belas Artes (Rio de Janeiro); high-resolution photograph of the work, downscaled to 3840 px |
 
@@ -39,8 +39,8 @@ The processing was done by the theme author and is not the painters' work.
 
 | File | Source work | Author of the original work |
 |---|---|---|
-| `14-debret-alegoria-imperial.jpg` | Imperial allegory (signed "J. B. Debret") | Jean-Baptiste Debret — the source was only 530 px wide |
-| `15-cerimonia-imperial.jpg` | *Juramento da Princesa Isabel* (Oath of Princess Isabel, 1875), Museu Imperial, Petrópolis | Victor Meirelles |
+| `14-debret-alegoria-imperial.webp` | Imperial allegory (signed "J. B. Debret") | Jean-Baptiste Debret — the source was only 530 px wide |
+| `15-cerimonia-imperial.webp` | *Juramento da Princesa Isabel* (Oath of Princess Isabel, 1875), Museu Imperial, Petrópolis | Victor Meirelles |
 
 ## Open questions
 

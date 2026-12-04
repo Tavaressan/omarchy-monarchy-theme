@@ -25,30 +25,9 @@ Shown cropped to 16:9, the way they fill the screen. Cycle through them with `om
 
 ## Optional extras
 
-Omarchy does not apply a screensaver or wallpaper rotation per theme, so these two extras are installed
-separately, with a script:
-
-```bash
-cd ~/.config/omarchy/themes/monarchy
-bash install-extras.sh                  # install both
-bash install-extras.sh --screensaver    # screensaver only
-bash install-extras.sh --rotate         # wallpaper rotation only
-bash install-extras.sh --uninstall      # undo (combine with --screensaver or --rotate)
-```
-
-### Screensaver
-Copies `screensaver.txt` (ASCII art of the imperial coat of arms) to `~/.config/omarchy/branding/screensaver.txt`.
-If your current screensaver is different, it is saved as `screensaver.txt.bak-antes-monarchy`.
-Test it with `SUPER + CTRL + S`. To go back to the default: `bash install-extras.sh --uninstall --screensaver`.
-
-### Wallpaper rotation
-Creates a systemd user timer (`monarchy-bg-rotate.timer`) that runs `omarchy-theme-bg-next`
-every 15 minutes, **only while Monarchy is the active theme**.
-To change the interval, edit `OnUnitActiveSec` in `~/.config/systemd/user/monarchy-bg-rotate.timer`
-and run `systemctl --user daemon-reload && systemctl --user restart monarchy-bg-rotate.timer`.
-
-Wallpapers rotate in alphabetical order (01, 02, …, 16) and wrap around at the end of the list.
-To switch manually: `omarchy theme bg next`.
+A screensaver (ASCII art of the imperial coat of arms) and automatic wallpaper rotation are available
+separately, since themes do not ship scripts:
+[omarchy-monarchy-extras](https://github.com/Tavaressan/omarchy-monarchy-extras).
 
 ## Contents
 
@@ -58,7 +37,4 @@ To switch manually: `omarchy theme bg next`.
 | `backgrounds/` | 16 wallpapers (credits in `CREDITS.md`) |
 | `CREDITS.md` | Author and source of each artwork |
 | `icons.theme` | Icon theme (Yaru-warty-brown) |
-| `screensaver.txt` | Screensaver (extra) |
-| `extras/` | systemd units for wallpaper rotation (extra) |
-| `install-extras.sh` | Extras installer |
 | `docs/wallpapers/` | Wallpaper thumbnails for this README |
