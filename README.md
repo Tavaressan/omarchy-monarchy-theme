@@ -1,52 +1,64 @@
-# Monarchy — Brasil Imperial
+# Monarchy — Imperial Brazil
 
-Tema escuro para o [Omarchy](https://omarchy.org) com paleta derivada de pinturas históricas do Império do Brasil
-(Victor Meirelles, Pedro Américo, Debret e outros), com 16 wallpapers. Créditos das obras em [CREDITS.md](CREDITS.md).
+A dark theme for [Omarchy](https://omarchy.org) with a palette drawn from historical paintings of the Empire of Brazil
+(Victor Meirelles, Pedro Américo, Debret and others), shipping 16 wallpapers. Artwork credits are in [CREDITS.md](CREDITS.md).
 
 ![preview](preview.png)
 
-## Instalação
+## Installation
 
 ```bash
 omarchy theme install https://github.com/Tavaressan/omarchy-monarchy-theme
 omarchy theme set Monarchy
 ```
 
-## Extras opcionais
+## Wallpapers
 
-O Omarchy não aplica protetor de tela nem rotação de wallpaper por tema, então estes dois extras
-são instalados à parte, com um script:
+Shown cropped to 16:9, the way they fill the screen. Cycle through them with `omarchy theme bg next`.
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![01](docs/wallpapers/01-independencia-ou-morte.webp)<br>**01** · *Independence or Death* | ![02](docs/wallpapers/02-questao-christie.webp)<br>**02** · *The Christie Affair* (study) | ![03](docs/wallpapers/03-guararapes.webp)<br>**03** · *Battle of Guararapes* (study) | ![04](docs/wallpapers/04-passagem-de-humaita.webp)<br>**04** · *Passage of Humaitá* (study) |
+| ![05](docs/wallpapers/05-pintura-5.webp)<br>**05** · Rescue of the *Ocean Monarch* | ![06](docs/wallpapers/06-pintura-6.webp)<br>**06** · *Urban Landscape* | ![07](docs/wallpapers/07-pintura-7.webp)<br>**07** · *Imperial Palace of Petrópolis* | ![08](docs/wallpapers/08-pintura-8.webp)<br>**08** · *View of Salvador* |
+| ![09](docs/wallpapers/09-pintura-9.webp)<br>**09** · *Paulo Afonso Falls* | ![10](docs/wallpapers/10-pintura-10.webp)<br>**10** · *Avenue of Palms* | ![11](docs/wallpapers/11-pintura-11.webp)<br>**11** · *Review of the Troops at Praia Grande* | ![12](docs/wallpapers/12-sagracao-de-dom-pedro-ii.webp)<br>**12** · *Consecration of Pedro II* (study) |
+| ![13](docs/wallpapers/13-batalha-do-riachuelo.webp)<br>**13** · *Battle of Riachuelo* | ![14](docs/wallpapers/14-debret-alegoria-imperial.webp)<br>**14** · Imperial allegory (Debret) | ![15](docs/wallpapers/15-cerimonia-imperial.webp)<br>**15** · Imperial ceremony | ![16](docs/wallpapers/16-primeira-missa-no-brasil.webp)<br>**16** · *The First Mass in Brazil* |
+
+## Optional extras
+
+Omarchy does not apply a screensaver or wallpaper rotation per theme, so these two extras are installed
+separately, with a script:
 
 ```bash
 cd ~/.config/omarchy/themes/monarchy
-bash install-extras.sh                  # instala os dois
-bash install-extras.sh --screensaver    # só o protetor de tela
-bash install-extras.sh --rotate         # só a rotação de wallpaper
-bash install-extras.sh --uninstall      # desfaz (combine com --screensaver ou --rotate)
+bash install-extras.sh                  # install both
+bash install-extras.sh --screensaver    # screensaver only
+bash install-extras.sh --rotate         # wallpaper rotation only
+bash install-extras.sh --uninstall      # undo (combine with --screensaver or --rotate)
 ```
 
-### Protetor de tela
-Copia `screensaver.txt` (arte ASCII do brasão imperial) para `~/.config/omarchy/branding/screensaver.txt`.
-Seu protetor atual, se for diferente, é salvo como `screensaver.txt.bak-antes-monarchy`.
-Teste com `SUPER + CTRL + S`. Para voltar ao padrão: `bash install-extras.sh --uninstall --screensaver`.
+### Screensaver
+Copies `screensaver.txt` (ASCII art of the imperial coat of arms) to `~/.config/omarchy/branding/screensaver.txt`.
+If your current screensaver is different, it is saved as `screensaver.txt.bak-antes-monarchy`.
+Test it with `SUPER + CTRL + S`. To go back to the default: `bash install-extras.sh --uninstall --screensaver`.
 
-### Rotação de wallpaper
-Cria um timer de usuário do systemd (`monarchy-bg-rotate.timer`) que roda `omarchy-theme-bg-next`
-a cada 15 minutos, **somente enquanto o tema ativo for o Monarchy**.
-Para mudar o intervalo, edite `OnUnitActiveSec` em `~/.config/systemd/user/monarchy-bg-rotate.timer`
-e rode `systemctl --user daemon-reload && systemctl --user restart monarchy-bg-rotate.timer`.
+### Wallpaper rotation
+Creates a systemd user timer (`monarchy-bg-rotate.timer`) that runs `omarchy-theme-bg-next`
+every 15 minutes, **only while Monarchy is the active theme**.
+To change the interval, edit `OnUnitActiveSec` in `~/.config/systemd/user/monarchy-bg-rotate.timer`
+and run `systemctl --user daemon-reload && systemctl --user restart monarchy-bg-rotate.timer`.
 
-A ordem é alfabética (01, 02, …, 16) e volta ao início no fim da lista.
-Troca manual: `omarchy theme bg next`.
+Wallpapers rotate in alphabetical order (01, 02, …, 16) and wrap around at the end of the list.
+To switch manually: `omarchy theme bg next`.
 
-## Conteúdo
+## Contents
 
-| Arquivo | Função |
+| File | Purpose |
 |---|---|
-| `colors.toml` | Paleta do tema |
-| `backgrounds/` | 16 wallpapers (créditos em `CREDITS.md`) |
-| `CREDITS.md` | Autoria e fonte de cada obra |
-| `icons.theme` | Tema de ícones (Yaru-warty-brown) |
-| `screensaver.txt` | Protetor de tela (extra) |
-| `extras/` | Unidades systemd da rotação (extra) |
-| `install-extras.sh` | Instalador dos extras |
+| `colors.toml` | Theme palette |
+| `backgrounds/` | 16 wallpapers (credits in `CREDITS.md`) |
+| `CREDITS.md` | Author and source of each artwork |
+| `icons.theme` | Icon theme (Yaru-warty-brown) |
+| `screensaver.txt` | Screensaver (extra) |
+| `extras/` | systemd units for wallpaper rotation (extra) |
+| `install-extras.sh` | Extras installer |
+| `docs/wallpapers/` | Wallpaper thumbnails for this README |

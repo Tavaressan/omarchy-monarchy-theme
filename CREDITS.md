@@ -1,45 +1,47 @@
-# Créditos dos wallpapers
+# Wallpaper credits
 
-Os 16 wallpapers de `backgrounds/` são reproduções de obras do século XIX ligadas ao Império do Brasil.
-Todas as obras citadas são de autores falecidos há mais de 70 anos ou de autoria anônima/não identificada, e as
-reproduções vêm de acervos que as disponibilizam em domínio público (Wikimedia Commons, Brasiliana Iconográfica, Google Arts & Culture).
-Confira a licença da reprodução na fonte antes de reutilizar uma imagem fora deste tema.
+The 16 wallpapers in `backgrounds/` are reproductions of 19th-century works connected to the Empire of Brazil.
+All works listed are by authors who died more than 70 years ago or are anonymous/unidentified, and the
+reproductions come from collections that make them available in the public domain (Wikimedia Commons, Brasiliana Iconográfica, Google Arts & Culture).
+Check the license of the reproduction at its source before reusing an image outside this theme.
 
-Como a identificação foi feita:
-- **01–04, 12, 13:** pelo nome dos arquivos originais de origem (padrão Wikimedia Commons).
-- **05–11:** por busca reversa de imagem (Google Lens), conferida nos registros da Brasiliana Iconográfica e da Wikimedia Commons.
-- **14, 15:** por comparação visual com a obra original (ver abaixo).
-- **16:** obra reconhecida pelo conteúdo (*A Primeira Missa no Brasil*, de Victor Meirelles); o arquivo de origem não citava o autor.
+How each work was identified:
+- **01–04, 12, 13:** from the original source file names (Wikimedia Commons naming).
+- **05–11:** by reverse image search (Google Lens), checked against the Brasiliana Iconográfica and Wikimedia Commons records.
+- **14, 15:** by visual comparison with the original work (see below).
+- **16:** recognized from its content (*A Primeira Missa no Brasil*, by Victor Meirelles); the source file did not name the author.
 
-## Obras
+Titles are given in their original Portuguese, with an English translation where useful.
 
-| Arquivo | Obra | Autor | Acervo / observação |
+## Works
+
+| File | Work | Author | Collection / notes |
 |---|---|---|---|
-| `01-independencia-ou-morte.jpg` | *Independência ou Morte* (1888) | Pedro Américo | Museu Paulista (USP) |
-| `02-questao-christie.jpg` | *Estudo para a Questão Christie* (1864) | Victor Meirelles | Estudo preparatório, não a tela final |
-| `03-guararapes.jpg` | *Estudo para a Batalha dos Guararapes* (1874–1878) | Victor Meirelles | Estudo preparatório, não a tela final |
-| `04-passagem-de-humaita.jpg` | *Estudo para a Passagem de Humaitá* (1868–1870) | Victor Meirelles | Estudo preparatório, não a tela final |
-| `05-pintura-5.jpg` | Resgate dos passageiros da barca *Ocean Monarch* por fragata brasileira (cena de 1848) | Samuel Walters | Itaú Cultural / Brasiliana Iconográfica |
-| `06-pintura-6.jpg` | *Paisagem urbana* (atribuído, c. 1870) | Adolphe Potémont | Pinacoteca do Estado de São Paulo |
-| `07-pintura-7.jpg` | *Palácio Imperial de Petrópolis* (c. 1855), óleo sobre tela | Agostinho José da Mota | Pinacoteca do Estado de São Paulo |
-| `08-pintura-8.jpg` | *Vista da cidade de Salvador* (c. 1860) | Autoria não identificada | Pinacoteca do Estado de São Paulo |
-| `09-pintura-9.jpg` | *Cachoeira de Paulo Afonso* (c. 1863), óleo sobre tela | Germano Wahnschaffe | Coleção Brasiliana Itaú |
-| `10-pintura-10.jpg` | *Avenue of Palms. Botanical Gardens. Rio de Janeiro*, aquarela | Autoria anônima | Coleção Brasiliana Iconográfica |
-| `11-pintura-11.jpg` | *Revista das tropas destinadas a Montevidéu, na Praia Grande* | Jean-Baptiste Debret | Pinacoteca do Estado de São Paulo |
-| `12-sagracao-de-dom-pedro-ii.jpg` | *Estudo para a Sagração de Dom Pedro II* (c. 1840) | Manuel de Araújo Porto-Alegre | Estudo preparatório |
-| `13-batalha-do-riachuelo.jpg` | *Batalha do Riachuelo*, cópia no Palácio Pedro Ernesto (Rio de Janeiro) | **A confirmar** (autor da cópia) | O tema é o de *Combate Naval do Riachuelo*, de Victor Meirelles; a autoria desta cópia não está identificada |
-| `16-primeira-missa-no-brasil.jpg` | *A Primeira Missa no Brasil* (1861) | Victor Meirelles | Museu Nacional de Belas Artes (Rio de Janeiro); fotografia da obra em alta resolução, reduzida para 3840 px |
+| `01-independencia-ou-morte.jpg` | *Independência ou Morte* (Independence or Death, 1888) | Pedro Américo | Museu Paulista (USP) |
+| `02-questao-christie.jpg` | *Estudo para a Questão Christie* (Study for The Christie Affair, 1864) | Victor Meirelles | Preparatory study, not the final canvas |
+| `03-guararapes.jpg` | *Estudo para a Batalha dos Guararapes* (Study for the Battle of Guararapes, 1874–1878) | Victor Meirelles | Preparatory study, not the final canvas |
+| `04-passagem-de-humaita.jpg` | *Estudo para a Passagem de Humaitá* (Study for the Passage of Humaitá, 1868–1870) | Victor Meirelles | Preparatory study, not the final canvas |
+| `05-pintura-5.jpg` | Rescue of the passengers of the barque *Ocean Monarch* by a Brazilian frigate (scene from 1848) | Samuel Walters | Itaú Cultural / Brasiliana Iconográfica |
+| `06-pintura-6.jpg` | *Paisagem urbana* (Urban Landscape; attributed, c. 1870) | Adolphe Potémont | Pinacoteca do Estado de São Paulo |
+| `07-pintura-7.jpg` | *Palácio Imperial de Petrópolis* (Imperial Palace of Petrópolis, c. 1855), oil on canvas | Agostinho José da Mota | Pinacoteca do Estado de São Paulo |
+| `08-pintura-8.jpg` | *Vista da cidade de Salvador* (View of the City of Salvador, c. 1860) | Unidentified author | Pinacoteca do Estado de São Paulo |
+| `09-pintura-9.jpg` | *Cachoeira de Paulo Afonso* (Paulo Afonso Falls, c. 1863), oil on canvas | Germano Wahnschaffe | Coleção Brasiliana Itaú |
+| `10-pintura-10.jpg` | *Avenue of Palms. Botanical Gardens. Rio de Janeiro*, watercolor | Anonymous | Coleção Brasiliana Iconográfica |
+| `11-pintura-11.jpg` | *Revista das tropas destinadas a Montevidéu, na Praia Grande* (Review of the Troops Bound for Montevideo, at Praia Grande) | Jean-Baptiste Debret | Pinacoteca do Estado de São Paulo |
+| `12-sagracao-de-dom-pedro-ii.jpg` | *Estudo para a Sagração de Dom Pedro II* (Study for the Consecration of Dom Pedro II, c. 1840) | Manuel de Araújo Porto-Alegre | Preparatory study |
+| `13-batalha-do-riachuelo.jpg` | *Batalha do Riachuelo* (Battle of Riachuelo), copy at the Palácio Pedro Ernesto (Rio de Janeiro) | **To be confirmed** (author of the copy) | The subject is Victor Meirelles's *Combate Naval do Riachuelo*; the author of this copy has not been identified |
+| `16-primeira-missa-no-brasil.jpg` | *A Primeira Missa no Brasil* (The First Mass in Brazil, 1861) | Victor Meirelles | Museu Nacional de Belas Artes (Rio de Janeiro); high-resolution photograph of the work, downscaled to 3840 px |
 
-## Versões com processamento digital
+## Digitally processed versions
 
-Estes dois wallpapers foram **refeitos digitalmente** (cores e resolução) a partir de obras de domínio público.
-O processamento foi feito pelo autor do tema e não é obra dos pintores.
+These two wallpapers were **digitally reworked** (color and resolution) from public-domain works.
+The processing was done by the theme author and is not the painters' work.
 
-| Arquivo | Obra de origem | Autor da obra original |
+| File | Source work | Author of the original work |
 |---|---|---|
-| `14-debret-alegoria-imperial.jpg` | Alegoria imperial (assinada "J. B. Debret") | Jean-Baptiste Debret — a fonte tinha apenas 530 px |
-| `15-cerimonia-imperial.jpg` | *Juramento da Princesa Isabel* (1875), Museu Imperial, Petrópolis | Victor Meirelles |
+| `14-debret-alegoria-imperial.jpg` | Imperial allegory (signed "J. B. Debret") | Jean-Baptiste Debret — the source was only 530 px wide |
+| `15-cerimonia-imperial.jpg` | *Juramento da Princesa Isabel* (Oath of Princess Isabel, 1875), Museu Imperial, Petrópolis | Victor Meirelles |
 
-## Pendente
+## Open questions
 
-- **13:** identificar o autor da cópia exposta no Palácio Pedro Ernesto. Contribuições são bem-vindas.
+- **13:** identify the author of the copy displayed at the Palácio Pedro Ernesto. Contributions are welcome.
